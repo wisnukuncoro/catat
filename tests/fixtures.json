@@ -1,0 +1,360 @@
+{
+ "voice": [
+  [
+   "beli kopi dua puluh lima ribu",
+   25000,
+   "expense",
+   "cash",
+   null,
+   "food"
+  ],
+  [
+   "parkir 5rb",
+   5000,
+   "expense",
+   "cash",
+   null,
+   "transport"
+  ],
+  [
+   "nonton bioskop 50 ribu pakai BCA",
+   50000,
+   "expense",
+   "bca",
+   null,
+   "entertainment"
+  ],
+  [
+   "tarik tunai 500 ribu dari Mandiri",
+   500000,
+   "transfer",
+   "mandiri",
+   "cash",
+   null
+  ],
+  [
+   "gajian 8 juta ke BCA",
+   8000000,
+   "income",
+   "bca",
+   null,
+   null
+  ],
+  [
+   "lunch 45k",
+   45000,
+   "expense",
+   "cash",
+   null,
+   "food"
+  ],
+  [
+   "grab 23 thousand",
+   23000,
+   "expense",
+   "cash",
+   null,
+   "transport"
+  ],
+  [
+   "bayar kos setengah juta pakai Jago",
+   500000,
+   "expense",
+   "jago",
+   null,
+   "others"
+  ],
+  [
+   "servis motor 1,5 juta",
+   1500000,
+   "expense",
+   "cash",
+   null,
+   "transport"
+  ],
+  [
+   "isi bensin seratus dua puluh ribu pakai GoPay",
+   120000,
+   "expense",
+   "gopay",
+   null,
+   "transport"
+  ],
+  [
+   "makan siang 35.000",
+   35000,
+   "expense",
+   "cash",
+   null,
+   "food"
+  ],
+  [
+   "Rp25.000 nasi goreng",
+   25000,
+   "expense",
+   "cash",
+   null,
+   "food"
+  ],
+  [
+   "coffee twenty five thousand",
+   25000,
+   "expense",
+   "cash",
+   null,
+   "food"
+  ],
+  [
+   "movie tickets one hundred twenty thousand with BCA",
+   120000,
+   "expense",
+   "bca",
+   null,
+   "entertainment"
+  ],
+  [
+   "top up GoPay 100 ribu dari BCA",
+   100000,
+   "transfer",
+   "bca",
+   "gopay",
+   null
+  ],
+  [
+   "terima transfer 2 juta ke Jago",
+   2000000,
+   "income",
+   "jago",
+   null,
+   null
+  ],
+  [
+   "salary 10 million to Mandiri",
+   10000000,
+   "income",
+   "mandiri",
+   null,
+   null
+  ],
+  [
+   "beli 2 kopi 30 ribu",
+   30000,
+   "expense",
+   "cash",
+   null,
+   "food"
+  ],
+  [
+   "tol 15rb",
+   15000,
+   "expense",
+   "cash",
+   null,
+   "transport"
+  ],
+  [
+   "bayar cicilan sejuta dua ratus",
+   1200000,
+   "expense",
+   "cash",
+   null,
+   "others"
+  ],
+  [
+   "beli pulsa lima puluh ribu pakai DANA",
+   50000,
+   "expense",
+   "dana",
+   null,
+   "others"
+  ],
+  [
+   "spotify 55k pakai Jago",
+   55000,
+   "expense",
+   "jago",
+   null,
+   "entertainment"
+  ],
+  [
+   "lunch di warung lima belas ribu",
+   15000,
+   "expense",
+   "cash",
+   null,
+   "food"
+  ],
+  [
+   "withdraw 300 thousand from BCA",
+   300000,
+   "transfer",
+   "bca",
+   "cash",
+   null
+  ],
+  [
+   "transfer 1 juta dari BCA ke Jago",
+   1000000,
+   "transfer",
+   "bca",
+   "jago",
+   null
+  ],
+  [
+   "gofood 1 juta 250 ribu pake OVO",
+   1250000,
+   "expense",
+   "ovo",
+   null,
+   "food"
+  ],
+  [
+   "satu koma lima juta buat sewa",
+   1500000,
+   "expense",
+   "cash",
+   null,
+   "others"
+  ],
+  [
+   "dinner half a million",
+   500000,
+   "expense",
+   "cash",
+   null,
+   "food"
+  ]
+ ],
+ "receipts": {
+  "spbu": "11.06\n4G 31\nTransaksi Berhasil\n09 Nov 2026 | 18:23:51 WIB\nTotal\nRp 55.000,00\nQRIS SPBU 34.42120 CIAGEL-HO\nSERANG\nTipe Transaksi QRIS\nKategori Transportasi\nNo. Ref blu 2234 3119 2644\nDetail\nPunya masalah dengan transaksi ini?\nHubungi Tim haloblu",
+  "ikea": "11.05\nTransaksi Berhasil\n06 Des 2026 | 18:40:30 WIB\nTotal\nRp\n135.800,00\nIF - IKEA ALAM SUTERA\nTANGERANG\nTipe Transaksi\nQRIS\nKategori\nShopping\nNo. Ref blu\n5572 3045 7905\nDetail\nHubungi Tim haloblu",
+  "laundry": "11.05\n4G\nTransaksi Berhasil\n09 Des 2026 | 20:21:35 WIB\nTotal\nRp 24.000.00\nBRIS, Shaynala Laundry\nJakarta Utara (\nTipe Transaksi QRIS\nKategori Uang Keluar\nNo. Ref blu AAAA AAFJ OUPS\nDetail\nPunya masalah dengan transaksi ini?\nHubungi Tim haloblu",
+  "bifast": "11.04\nTransaksi Berhasil\n10 Des 2026 | 17:10:18 WIB\nNominal\nRp 100.000,00\nBCA KUNCORO WISNU JATI\nBCA - 7772 7525 82\nTipe Transaksi BI-FAST\nKategori Uang Keluar\nNo. Ref blu 1796 8974 1817 9969\nPunya masalah dengan transaksi ini?\nHubungi Tim haloblu",
+  "juice": "11.04\nTransaksi Berhasil\n11 Des 2026 | 09:06:48 WIB\nTotal\nRp 16.000,00\nUnank Juice Depot\nJAKARTA UTARA\nTipe Transaksi QRIS\nKategori Makanan & Minuman\nNo. Ref blu AAAA AAGI S6JM\nDetail\nHubungi Tim haloblu",
+  "amanah": "11.04\nTransaksi Berhasil\n11 Des 2026 | 09:07:27 WIB\nTotal\nRv 6000.00\nBRIS Amanah Depot\nJAKARTA UTARA\nQRIS\nMakanan &Minuman\nAAAA AAGI UPPO\nDetail",
+  "bca_transfer": "m-BCA\nTransfer Berhasil\n12/11/2026 14:02:10\nRekening Tujuan\n1234567890\nNama Penerima\nBUDI SANTOSO\nNominal\nRp 250.000,00\nBiaya Admin\nRp 0,00\nNo. Referensi\nMB12345678\n",
+  "gopay_en": "Payment successful\nGoPay\nPaid to Kopi Kenangan - Senayan City\nAmount IDR 25,000.00\nDate 05 Nov 2026 08:15 WIB\nTransaction ID: 9F8A7B6C5D4E\n"
+ },
+ "expect": {
+  "spbu": [
+   55000,
+   "blu",
+   "transport",
+   "SPBU 34.42120 CIAGEL-HO",
+   "223431192644",
+   [
+    2026,
+    11,
+    9,
+    18,
+    23,
+    51
+   ]
+  ],
+  "ikea": [
+   135800,
+   "blu",
+   "others",
+   "IF - IKEA ALAM SUTERA",
+   "557230457905",
+   [
+    2026,
+    12,
+    6,
+    18,
+    40,
+    30
+   ]
+  ],
+  "laundry": [
+   24000,
+   "blu",
+   "others",
+   "Shaynala Laundry",
+   "AAAAAAFJOUPS",
+   [
+    2026,
+    12,
+    9,
+    20,
+    21,
+    35
+   ]
+  ],
+  "bifast": [
+   100000,
+   "blu",
+   "others",
+   "KUNCORO WISNU JATI",
+   "1796897418179969",
+   [
+    2026,
+    12,
+    10,
+    17,
+    10,
+    18
+   ]
+  ],
+  "juice": [
+   16000,
+   "blu",
+   "food",
+   "Unank Juice Depot",
+   "AAAAAAGIS6JM",
+   [
+    2026,
+    12,
+    11,
+    9,
+    6,
+    48
+   ]
+  ],
+  "amanah": [
+   6000,
+   null,
+   "food",
+   "Amanah Depot",
+   "AAAAAAGIUPPO",
+   [
+    2026,
+    12,
+    11,
+    9,
+    7,
+    27
+   ]
+  ],
+  "bca_transfer": [
+   250000,
+   "bca",
+   "others",
+   "BUDI SANTOSO",
+   "MB12345678",
+   [
+    2026,
+    11,
+    12,
+    14,
+    2,
+    10
+   ]
+  ],
+  "gopay_en": [
+   25000,
+   "gopay",
+   "food",
+   "Kopi Kenangan - Senayan City",
+   "9F8A7B6C5D4E",
+   [
+    2026,
+    11,
+    5,
+    8,
+    15,
+    0
+   ]
+  ]
+ }
+}

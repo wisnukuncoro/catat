@@ -1,0 +1,3 @@
+# Only used if you deploy with the Supabase CLI:  supabase functions deploy capture
+[functions.capture]
+verify_jwt = false
